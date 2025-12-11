@@ -1,0 +1,4 @@
+C:\Users\mathe\Downloads\EAD SENAI_11.12.2025\obj\Debug\net9.0\EAD SENAI_11.12.2025.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\Downloads\EAD SENAI_11.12.2025\obj\Debug\net9.0\EAD SENAI_11.12.2025.AssemblyInfoInputs.cache
+C:\Users\mathe\Downloads\EAD SENAI_11.12.2025\obj\Debug\net9.0\EAD SENAI_11.12.2025.AssemblyInfo.cs
+C:\Users\mathe\Downloads\EAD SENAI_11.12.2025\obj\Debug\net9.0\EAD SENAI_11.12.2025.csproj.CoreCompileInputs.cache
